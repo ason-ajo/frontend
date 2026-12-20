@@ -438,7 +438,7 @@ function EmployeeCasesCommandGroup({
 			{
 				...params,
 				employeeId: employee.id,
-				caseName: encodeURIComponent(_case.name),
+				caseName: _case.name,
 			},
 		);
 		navigate(path);
@@ -481,7 +481,7 @@ function CompanyCasesCommandGroup({
 	function onCaseSelected(_case: AvailableCase) {
 		const path = generatePath(basePath + "/company/new/:caseName", {
 			...params,
-			caseName: encodeURIComponent(_case.name),
+			caseName: _case.name,
 		});
 		navigate(path);
 		close();
